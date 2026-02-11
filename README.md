@@ -39,45 +39,10 @@ const BASE_URL = "[https://api.themoviedb.org/3](https://api.themoviedb.org/3)";
 **Generated:** 2/11/2026, 4:40:16 AM
 **Root Path:** `c:\Users\pc\Desktop\Teaching\React`
 
-```
 
-└── 📁 frontend
-├── 📁 public
-│ └── 🖼️ vite.svg
-├── 📁 src
-│ ├── 📁 assets
-│ │ └── 🖼️ react.svg
-│ ├── 📁 components
-│ │ ├── 📄 MovieCard.jsx
-│ │ └── 📄 NavBar.jsx
-│ ├── 📁 context
-│ │ └── 📄 MovieContext.jsx
-│ ├── 📁 css
-│ │ ├── 🎨 App.css
-│ │ ├── 🎨 Favorites.css
-│ │ ├── 🎨 Home.css
-│ │ ├── 🎨 MovieCard.css
-│ │ ├── 🎨 NavBar.css
-│ │ └── 🎨 index.css
-│ ├── 📁 pages
-│ │ ├── 📄 Favorites.jsx
-│ │ └── 📄 Home.jsx
-│ ├── 📁 services
-│ │ └── 📄 api.js
-│ ├── 📄 App.jsx
-│ └── 📄 main.jsx
-├── ⚙️ .gitignore
-├── 📝 README.md
-├── 📄 eslint.config.js
-├── 🌐 index.html
-├── ⚙️ package-lock.json
-├── ⚙️ package.json
-└── 📄 vite.config.js
+
 
 ```
-
----
-
 
 # React + Vite
 
@@ -95,4 +60,7 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+```
+
 ```
